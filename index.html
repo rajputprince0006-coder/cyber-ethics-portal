@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cyber Ethics Awareness Portal – Stay Safe in the Digital World</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ALERT BANNER -->
+<div class="alert-banner">
+  <span class="alert-icon"><i class="fas fa-shield-alt"></i></span>
+  <marquee behavior="scroll" direction="left" scrollamount="4">
+    ⚠️ STAY SAFE ONLINE – CYBER AWARENESS INITIATIVE &nbsp;&nbsp;|&nbsp;&nbsp; 🔒 Never Share Your OTP or Passwords &nbsp;&nbsp;|&nbsp;&nbsp; 🛡️ Report Cyber Crime: cybercrime.gov.in &nbsp;&nbsp;|&nbsp;&nbsp; ⚠️ STAY SAFE ONLINE – CYBER AWARENESS INITIATIVE &nbsp;&nbsp;|&nbsp;&nbsp; 📵 Avoid Suspicious Links &nbsp;&nbsp;|&nbsp;&nbsp; 🔐 Protect Your Digital Identity
+  </marquee>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <div class="logo-badge">
+        <i class="fas fa-shield-halved"></i>
+      </div>
+      <div class="logo-text">
+        <span class="logo-title">CYBER ETHICS</span>
+        <span class="logo-sub">AWARENESS PORTAL</span>
+      </div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#principles" class="nav-link">Principles</a></li>
+      <li><a href="#laws" class="nav-link">Cyber Laws</a></li>
+      <li><a href="#safety" class="nav-link">Safety Tips</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">MONITORING ACTIVE</span>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+  <canvas id="matrixCanvas"></canvas>
+  <div class="hero-grid-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <i class="fas fa-user-shield"></i>
+      <span>OFFICIAL CYBER DEPARTMENT PORTAL</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="title-line">CYBER ETHICS</span>
+      <span class="title-line accent">AWARENESS PORTAL</span>
+    </h1>
+    <p class="hero-subtitle">Stay Safe in the Digital World</p>
+    <p class="hero-desc">
+      A Cyber Inspector is monitoring and guiding citizens about online safety. 
+      Learn ethical internet practices, understand your digital rights, and protect yourself from cyber threats.
+    </p>
+    <div class="hero-cta">
+      <a href="#about" class="btn btn-primary"><i class="fas fa-rocket"></i> Explore Portal</a>
+      <a href="#safety" class="btn btn-outline"><i class="fas fa-shield-alt"></i> Safety Tips</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num" data-target="50000">0</span><span>+</span>
+        <span class="stat-label">Citizens Trained</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="1200">0</span><span>+</span>
+        <span class="stat-label">Crimes Reported</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="98">0</span><span>%</span>
+        <span class="stat-label">Cases Resolved</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-monitor">
+    <div class="monitor-frame">
+      <div class="monitor-screen">
+        <div class="monitor-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="monitor-title">CYBER WATCH SYSTEM v2.0</span>
+        </div>
+        <div class="monitor-content" id="monitorContent">
+          <div class="monitor-line">$ INITIALIZING CYBER WATCH...</div>
+          <div class="monitor-line">$ SCANNING NETWORK THREATS...</div>
+          <div class="monitor-line success">✓ FIREWALL: ACTIVE</div>
+          <div class="monitor-line success">✓ ENCRYPTION: ENABLED</div>
+          <div class="monitor-line warning">⚠ 3 SUSPICIOUS ACTIVITIES DETECTED</div>
+          <div class="monitor-line">$ ANALYZING USER BEHAVIOR...</div>
+          <div class="monitor-line success">✓ PORTAL STATUS: SECURE</div>
+          <div class="monitor-line blink">█ MONITORING IN PROGRESS_</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT CYBER ETHICS -->
+<section class="about" id="about">
+  <div class="section-container">
+    <div class="section-header">
+      <div class="section-tag"><i class="fas fa-info-circle"></i> ABOUT</div>
+      <h2 class="section-title">What is <span class="accent">Cyber Ethics?</span></h2>
+      <div class="title-line-dec"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <div class="about-card definition-card">
+          <div class="card-icon"><i class="fas fa-book-open"></i></div>
+          <h3>Definition</h3>
+          <p>Cyber Ethics refers to a code of responsible behavior on the internet. It is the application of moral principles and ethical standards to the use of technology, the internet, and digital communication. It governs how individuals, organizations, and institutions interact in cyberspace.</p>
+        </div>
+        <div class="about-card importance-card">
+          <div class="card-icon"><i class="fas fa-star"></i></div>
+          <h3>Why It Matters</h3>
+          <ul class="importance-list">
+            <li><i class="fas fa-check-circle"></i> Protects individuals from online exploitation</li>
+            <li><i class="fas fa-check-circle"></i> Promotes responsible digital citizenship</li>
+            <li><i class="fas fa-check-circle"></i> Maintains trust in digital infrastructure</li>
+            <li><i class="fas fa-check-circle"></i> Prevents cyberbullying and online harassment</li>
+            <li><i class="fas fa-check-circle"></i> Supports legal compliance and data protection</li>
+          </ul>
+        </div>
+      </div>
+      <div class="about-examples">
+        <h3 class="examples-title"><i class="fas fa-lightbulb"></i> Real-Life Examples</h3>
+        <div class="example-item">
+          <div class="example-num">01</div>
+          <div class="example-content">
+            <h4>Respecting Digital Privacy</h4>
+            <p>Not sharing someone else's personal photos or information without their consent on social media platforms.</p>
+          </div>
+        </div>
+        <div class="example-item">
+          <div class="example-num">02</div>
+          <div class="example-content">
+            <h4>Responsible Social Media Use</h4>
+            <p>Verifying news before sharing to prevent the spread of misinformation and fake news online.</p>
+          </div>
+        </div>
+        <div class="example-item">
+          <div class="example-num">03</div>
+          <div class="example-content">
+            <h4>Intellectual Property Rights</h4>
+            <p>Not downloading or using copyrighted software, music, or content without proper authorization or payment.</p>
+          </div>
+        </div>
+        <div class="example-item">
+          <div class="example-num">04</div>
+          <div class="example-content">
+            <h4>Ethical Hacking vs Cracking</h4>
+            <p>Using technical skills to improve security rather than exploit vulnerabilities for personal gain.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRINCIPLES -->
+<section class="principles" id="principles">
+  <div class="section-container">
+    <div class="section-header">
+      <div class="section-tag"><i class="fas fa-balance-scale"></i> PRINCIPLES</div>
+      <h2 class="section-title">Core <span class="accent">Cyber Ethics</span> Principles</h2>
+      <div class="title-line-dec"></div>
+      <p class="section-desc">The foundational pillars that guide ethical behavior in the digital world</p>
+    </div>
+    <div class="principles-grid">
+      <div class="principle-card" data-principle="privacy">
+        <div class="principle-glow"></div>
+        <div class="principle-icon">
+          <i class="fas fa-user-lock"></i>
+        </div>
+        <h3>Privacy</h3>
+        <p>Every individual has the right to control their personal information online. Respect others' privacy and protect your own digital footprint.</p>
+        <ul class="principle-points">
+          <li>Control your personal data</li>
+          <li>Respect others' information</li>
+          <li>Secure your digital identity</li>
+        </ul>
+        <div class="principle-badge">FUNDAMENTAL RIGHT</div>
+      </div>
+      <div class="principle-card" data-principle="security">
+        <div class="principle-glow"></div>
+        <div class="principle-icon">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <h3>Security</h3>
+        <p>Maintaining robust digital security protects not just individuals but the entire digital ecosystem from malicious threats.</p>
+        <ul class="principle-points">
+          <li>Use strong passwords</li>
+          <li>Enable two-factor auth</li>
+          <li>Keep software updated</li>
+        </ul>
+        <div class="principle-badge">CRITICAL PRACTICE</div>
+      </div>
+      <div class="principle-card" data-principle="respect">
+        <div class="principle-glow"></div>
+        <div class="principle-icon">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <h3>Respect</h3>
+        <p>Online interactions should mirror offline respect. Treat others with dignity, avoid cyberbullying, and foster a positive digital community.</p>
+        <ul class="principle-points">
+          <li>No cyberbullying</li>
+          <li>Respectful communication</li>
+          <li>Honor intellectual property</li>
+        </ul>
+        <div class="principle-badge">DIGITAL CIVILITY</div>
+      </div>
+      <div class="principle-card" data-principle="responsibility">
+        <div class="principle-glow"></div>
+        <div class="principle-icon">
+          <i class="fas fa-gavel"></i>
+        </div>
+        <h3>Responsibility</h3>
+        <p>Every digital action has consequences. Be accountable for your online behavior and understand the impact of your digital footprint.</p>
+        <ul class="principle-points">
+          <li>Think before you post</li>
+          <li>Report suspicious activity</li>
+          <li>Be a digital role model</li>
+        </ul>
+        <div class="principle-badge">ACCOUNTABILITY</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CYBER LAWS -->
+<section class="laws" id="laws">
+  <div class="section-container">
+    <div class="section-header">
+      <div class="section-tag"><i class="fas fa-gavel"></i> CYBER LAWS</div>
+      <h2 class="section-title">Legal <span class="accent">Framework</span> & Cyber Crimes</h2>
+      <div class="title-line-dec"></div>
+    </div>
+    <div class="laws-grid">
+      <div class="law-main-card">
+        <div class="law-header">
+          <div class="law-emblem"><i class="fas fa-landmark"></i></div>
+          <div>
+            <h3>Information Technology Act, 2000</h3>
+            <span class="law-tag">Government of India</span>
+          </div>
+        </div>
+        <p>The IT Act 2000 is India's primary legislation dealing with cybercrime and electronic commerce. It provides legal recognition to electronic transactions and digital signatures, and defines penalties for various cyber offences.</p>
+        <div class="law-sections">
+          <div class="law-section-item">
+            <span class="section-num">§ 43</span>
+            <span>Penalty for unauthorized access to computer systems</span>
+          </div>
+          <div class="law-section-item">
+            <span class="section-num">§ 66</span>
+            <span>Computer related offenses – imprisonment up to 3 years</span>
+          </div>
+          <div class="law-section-item">
+            <span class="section-num">§ 67</span>
+            <span>Publishing obscene material in electronic form</span>
+          </div>
+          <div class="law-section-item">
+            <span class="section-num">§ 72</span>
+            <span>Breach of confidentiality and privacy</span>
+          </div>
+        </div>
+      </div>
+      <div class="crimes-grid">
+        <h3 class="crimes-title"><i class="fas fa-exclamation-triangle"></i> Types of Cyber Crimes</h3>
+        <div class="crime-card hacking">
+          <div class="crime-icon"><i class="fas fa-terminal"></i></div>
+          <div class="crime-info">
+            <h4>Hacking</h4>
+            <p>Unauthorized access to computer systems, networks, or data. Punishment: Up to 3 years imprisonment and/or fine up to ₹5 lakh.</p>
+          </div>
+          <div class="crime-level high">HIGH RISK</div>
+        </div>
+        <div class="crime-card phishing">
+          <div class="crime-icon"><i class="fas fa-fish"></i></div>
+          <div class="crime-info">
+            <h4>Phishing</h4>
+            <p>Fraudulent attempts to steal sensitive information by disguising as trustworthy entities via email or fake websites.</p>
+          </div>
+          <div class="crime-level high">HIGH RISK</div>
+        </div>
+        <div class="crime-card identity">
+          <div class="crime-icon"><i class="fas fa-id-card"></i></div>
+          <div class="crime-info">
+            <h4>Identity Theft</h4>
+            <p>Stealing someone's personal information to commit fraud. Covered under Section 66C of IT Act with 3 years imprisonment.</p>
+          </div>
+          <div class="crime-level critical">CRITICAL</div>
+        </div>
+        <div class="crime-card fraud">
+          <div class="crime-icon"><i class="fas fa-money-bill-wave"></i></div>
+          <div class="crime-info">
+            <h4>Online Fraud</h4>
+            <p>Deceptive schemes to cheat individuals of money or valuables through digital platforms, fake shopping sites, or investment scams.</p>
+          </div>
+          <div class="crime-level critical">CRITICAL</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SAFETY TIPS -->
+<section class="safety" id="safety">
+  <div class="section-container">
+    <div class="section-header">
+      <div class="section-tag"><i class="fas fa-lock"></i> SAFETY AWARENESS</div>
+      <h2 class="section-title">Cyber <span class="accent">Safety</span> Guidelines</h2>
+      <div class="title-line-dec"></div>
+      <p class="section-desc">Follow these essential practices to protect yourself in the digital world</p>
+    </div>
+    <div class="safety-inspector">
+      <div class="inspector-badge">
+        <i class="fas fa-user-shield"></i>
+        <div class="inspector-text">
+          <strong>CYBER INSPECTOR MESSAGE</strong>
+          <p>"As a digital citizen, your security is your responsibility. Follow these guidelines to stay protected."</p>
+        </div>
+      </div>
+    </div>
+    <div class="safety-grid">
+      <div class="safety-card do">
+        <div class="safety-status do-status"><i class="fas fa-check"></i> DO THIS</div>
+        <div class="safety-icon"><i class="fas fa-key"></i></div>
+        <h4>Use Strong Passwords</h4>
+        <p>Create passwords with 12+ characters combining uppercase, lowercase, numbers, and symbols. Use a password manager.</p>
+        <div class="safety-example">
+          <code>✓ G#7kL$mN2@pQ9!</code>
+          <code class="bad">✗ password123</code>
+        </div>
+      </div>
+      <div class="safety-card dont">
+        <div class="safety-status dont-status"><i class="fas fa-times"></i> NEVER DO</div>
+        <div class="safety-icon"><i class="fas fa-comment-slash"></i></div>
+        <h4>Never Share Your OTP</h4>
+        <p>No bank, government agency, or company will ever ask for your OTP over phone or message. OTPs are strictly personal.</p>
+        <div class="safety-alert-box">
+          <i class="fas fa-exclamation-triangle"></i>
+          OTP Fraud is the #1 cyber crime in India
+        </div>
+      </div>
+      <div class="safety-card do">
+        <div class="safety-status do-status"><i class="fas fa-check"></i> DO THIS</div>
+        <div class="safety-icon"><i class="fas fa-shield-alt"></i></div>
+        <h4>Enable Two-Factor Auth</h4>
+        <p>Always enable 2FA on all your accounts. It adds an extra layer of security beyond your password.</p>
+        <ul class="safety-list">
+          <li><i class="fas fa-check"></i> Banking apps</li>
+          <li><i class="fas fa-check"></i> Social media</li>
+          <li><i class="fas fa-check"></i> Email accounts</li>
+        </ul>
+      </div>
+      <div class="safety-card dont">
+        <div class="safety-status dont-status"><i class="fas fa-times"></i> NEVER DO</div>
+        <div class="safety-icon"><i class="fas fa-link"></i></div>
+        <h4>Avoid Suspicious Links</h4>
+        <p>Don't click on unknown links in emails, SMS, or social media. Verify URLs before entering any personal information.</p>
+        <div class="safety-alert-box">
+          <i class="fas fa-exclamation-triangle"></i>
+          Check: https:// & padlock icon
+        </div>
+      </div>
+      <div class="safety-card do">
+        <div class="safety-status do-status"><i class="fas fa-check"></i> DO THIS</div>
+        <div class="safety-icon"><i class="fas fa-user-secret"></i></div>
+        <h4>Protect Personal Information</h4>
+        <p>Limit what you share on social media. Avoid posting your phone number, address, or financial details publicly.</p>
+        <ul class="safety-list">
+          <li><i class="fas fa-check"></i> Review privacy settings</li>
+          <li><i class="fas fa-check"></i> Limit location sharing</li>
+          <li><i class="fas fa-check"></i> Use secure platforms</li>
+        </ul>
+      </div>
+      <div class="safety-card dont">
+        <div class="safety-status dont-status"><i class="fas fa-times"></i> NEVER DO</div>
+        <div class="safety-icon"><i class="fas fa-wifi"></i></div>
+        <h4>Avoid Public Wi-Fi for Banking</h4>
+        <p>Never access banking or sensitive accounts on public Wi-Fi networks. Use a VPN if you must connect to public hotspots.</p>
+        <div class="safety-alert-box">
+          <i class="fas fa-exclamation-triangle"></i>
+          Public Wi-Fi is never secure
+        </div>
+      </div>
+    </div>
+    <div class="emergency-contact">
+      <div class="emergency-card">
+        <i class="fas fa-phone-alt"></i>
+        <div>
+          <strong>Cyber Crime Helpline</strong>
+          <span class="helpline-num">1930</span>
+        </div>
+      </div>
+      <div class="emergency-card">
+        <i class="fas fa-globe"></i>
+        <div>
+          <strong>Report Online</strong>
+          <span>cybercrime.gov.in</span>
+        </div>
+      </div>
+      <div class="emergency-card">
+        <i class="fas fa-envelope"></i>
+        <div>
+          <strong>Email Support</strong>
+          <span>cyber@police.gov.in</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-container">
+    <div class="section-header">
+      <div class="section-tag"><i class="fas fa-envelope"></i> CONTACT</div>
+      <h2 class="section-title">Report <span class="accent">Incident</span> / Get Help</h2>
+      <div class="title-line-dec"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-info-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <strong>Cyber Crime Cell</strong>
+            <span>Cyber Police Station, District Headquarters</span>
+          </div>
+        </div>
+        <div class="contact-info-card">
+          <i class="fas fa-phone"></i>
+          <div>
+            <strong>Helpline Number</strong>
+            <span>1930 (24/7 Available)</span>
+          </div>
+        </div>
+        <div class="contact-info-card">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <strong>Email</strong>
+            <span>cybercell@police.gov.in</span>
+          </div>
+        </div>
+        <div class="contact-info-card">
+          <i class="fas fa-clock"></i>
+          <div>
+            <strong>Office Hours</strong>
+            <span>Mon–Sat: 9:00 AM – 6:00 PM</span>
+          </div>
+        </div>
+        <div class="portal-notice">
+          <i class="fas fa-info-circle"></i>
+          <p>For emergency cyber incidents, call <strong>1930</strong> immediately. This form is for awareness inquiries and non-emergency reporting.</p>
+        </div>
+      </div>
+      <div class="contact-form-container">
+        <form class="contact-form" id="contactForm" action="submit.php" method="POST">
+          <div class="form-header">
+            <i class="fas fa-file-alt"></i>
+            <span>SUBMIT INQUIRY / REPORT</span>
+          </div>
+          <div class="form-group">
+            <label for="name"><i class="fas fa-user"></i> Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required/>
+            <div class="input-line"></div>
+          </div>
+          <div class="form-group">
+            <label for="email"><i class="fas fa-envelope"></i> Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required/>
+            <div class="input-line"></div>
+          </div>
+          <div class="form-group">
+            <label for="type"><i class="fas fa-tag"></i> Inquiry Type</label>
+            <select id="type" name="type">
+              <option value="general">General Inquiry</option>
+              <option value="report">Report Cyber Crime</option>
+              <option value="awareness">Request Awareness Program</option>
+              <option value="other">Other</option>
+            </select>
+            <div class="input-line"></div>
+          </div>
+          <div class="form-group">
+            <label for="message"><i class="fas fa-comment-alt"></i> Message / Description</label>
+            <textarea id="message" name="message" rows="5" placeholder="Describe your inquiry or incident in detail..." required></textarea>
+            <div class="input-line"></div>
+          </div>
+          <div class="form-disclaimer">
+            <i class="fas fa-lock"></i>
+            <span>Your submission is encrypted and secure. Information is handled in accordance with IT Act 2000.</span>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn">
+            <i class="fas fa-paper-plane"></i> SUBMIT REPORT
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <span>Report submitted successfully! Reference ID: <strong id="refId"></strong></span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid-bg"></div>
+  <div class="footer-container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <i class="fas fa-shield-halved"></i>
+          <div>
+            <span class="footer-logo-title">CYBER ETHICS PORTAL</span>
+            <span class="footer-logo-sub">Official Cyber Awareness Department</span>
+          </div>
+        </div>
+        <p class="footer-desc">Dedicated to creating a safe, secure, and ethical digital environment for every citizen. Empowering you with knowledge to navigate the digital world responsibly.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="#about"><i class="fas fa-chevron-right"></i> About Cyber Ethics</a></li>
+          <li><a href="#principles"><i class="fas fa-chevron-right"></i> Principles</a></li>
+          <li><a href="#laws"><i class="fas fa-chevron-right"></i> Cyber Laws</a></li>
+          <li><a href="#safety"><i class="fas fa-chevron-right"></i> Safety Tips</a></li>
+          <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> IT Act 2000</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> CERT-In Guidelines</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Digital India</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Cyber Dost</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Report Cyber Crime</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact-info">
+        <h4>Emergency Contact</h4>
+        <div class="footer-emergency">
+          <div class="emergency-num">1930</div>
+          <div class="emergency-label">National Cyber Crime Helpline</div>
+        </div>
+        <div class="footer-contact-items">
+          <div><i class="fas fa-globe"></i> cybercrime.gov.in</div>
+          <div><i class="fas fa-envelope"></i> cyber@police.gov.in</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-left">
+        <div class="status-indicator">
+          <span class="status-dot-footer"></span>
+          Portal Status: <strong>OPERATIONAL</strong>
+        </div>
+        <span class="footer-sep">|</span>
+        <span>Last Updated: <span id="lastUpdated"></span></span>
+      </div>
+      <div class="footer-bottom-center">
+        <p>© 2024 Cyber Ethics Awareness Portal | Government of India Initiative</p>
+        <p class="footer-disclaimer">This is an awareness portal. For legal advice, consult authorized legal professionals.</p>
+      </div>
+      <div class="footer-bottom-right">
+        <span>Secured by</span>
+        <strong><i class="fas fa-shield-alt"></i> CERT-In</strong>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- SCROLL TO TOP -->
+<button class="scroll-top" id="scrollTop">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
